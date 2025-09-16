@@ -1,0 +1,13 @@
+{
+ 	"accessories": [ 1028603, 37182663 ],
+	"faceId": 15324577,
+	"colors": 
+	{
+		"head": "#FFD1AA",
+		"leftArm": "0xFFD1AA",
+		"rightArm": "#FFD1AA",
+		"leftLeg": "#27F538",
+		"rightLeg": "#27F538",
+		"torso": "#2596be"
+	}
+}
